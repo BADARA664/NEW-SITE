@@ -1,0 +1,27 @@
+.container{
+    display:flex;
+    place-items: center;
+    text-align: center;
+}
+:root{
+    --gris: #d3d3d3;
+    --rouge: "8b000"
+}
+body{
+    background-color:ghostwhite;
+}
+ em{
+    font-style: var(--gris);
+ }
+header h1 {
+    color: red;
+}
+
+    header h2 {
+        color: blueviolet;
+    }
+    header h3 {
+        color: blueviolet;
+    
+    }
+    
